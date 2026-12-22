@@ -1,0 +1,4 @@
+/.env
+/.venv
+/processed_parquet
+/temp_raw_data.json 
